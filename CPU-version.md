@@ -24,4 +24,9 @@ The options available in the algorithm are the followings:
 
 `-h Prints this message`
 
+This outputs a rank of features separated by commas:
+
+`./fast-mrmr`
+
+`765,1582,1672,513,1671,1325,1381,1972,1423,1412`
 
