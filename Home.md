@@ -1,1 +1,20 @@
 Welcome to the fast-mRMR wiki!
+
+This is an improved greedy implementation of the classical feature selection method: minimum Redundancy and Maximum Relevance (mRMR); presented by Peng in [1]. Several optimizations have been introduced  in order to speed up the mutual information calculation, among them: 
+
+- **Cache marginal probabilities**: Instead of obtaining the marginal proba-
+bilities in each calculation of mutual information, those
+are computed only once at the beginning of the program, and cached.
+
+- **Accumulating redundancy**: This is the most important step of the opti-
+mization. Instead of calculating the mutual information between each candi-
+date feature and every selected feature in S, now redundancy is accumulated
+in each iteration (greedy approach).
+
+- **Data access pattern**: The access pattern of mRMR to the dataset is by feature, in contrast to many other ML (machine learning) algorithms, in which access pattern is row-wise. Although being a low-level technical nuance, this aspect can significantly degrade mRMR performance since random access has a much greater cost than block-wise access. This is specially important in the case of GPU, since data
+has to be transferred from CPU memory to GPU global memory. Here, we reorganize the way in which data is stored in memory, changing it to a columnar format.
+
+## References
+
+[1] "Feature selection based on mutual information: criteria of max-dependency, max-relevance, and min-redundancy," Hanchuan Peng, Fuhui Long, and Chris Ding IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol. 27, No. 8, pp.1226-1238, 2005.
+
