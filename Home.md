@@ -22,10 +22,10 @@ Here, we include implementations for this new proposal in several platforms.
 
 ## Project structure
 
-* _cpu_: C++ code for CPU (`[+info](https://github.com/sramirez/fast-mRMR/wiki/CPU-version)`).
-* _gpu_: CUDA code for GPU implementation (`[+info](https://github.com/sramirez/fast-mRMR/wiki/GPU-version)`)..
-* _spark_: Scala code for distributed processing in Apache Spark platform (`[+info](https://github.com/sramirez/fast-mRMR/wiki/Spark-version)`)..
-* _utils_: this contains a data reader program that transforms data in CSV format to the format required by fast-mRMR algorithm (in binary and columnar-wise format). It also includes a data generator method in case we want to generate synthetic data specifying the structure of this data (`[+info](https://github.com/sramirez/fast-mRMR/wiki/Data-Reader)`)..
+* _cpu_: C++ code for CPU ([+info](https://github.com/sramirez/fast-mRMR/wiki/CPU-version)).
+* _gpu_: CUDA code for GPU implementation ([+info](https://github.com/sramirez/fast-mRMR/wiki/GPU-version)).
+* _spark_: Scala code for distributed processing in Apache Spark platform ([+info](https://github.com/sramirez/fast-mRMR/wiki/Spark-version)).
+* _utils_: this contains a data reader program that transforms data in CSV format to the format required by fast-mRMR algorithm (in binary and columnar-wise format). It also includes a data generator method in case we want to generate synthetic data specifying the structure of this data ([+info](https://github.com/sramirez/fast-mRMR/wiki/Data-Reader)).
 * _examples_: a folder with examples for all versions implemented.   
 
 ## License
