@@ -20,7 +20,41 @@ To execute the feature selection method, we have to execute the following comman
 
 `$ spark-submit --master local[*] --driver-memory 4g --class examples.FStest ~/git/fast-mRMR/spark/target/spark-fast-mrmr-0.1.jar`
 
-Or it can be attached to a spark instance with the following command:
+his outputs a rank of features separated by commas and transform the instances in _a2a.libsvm_ to the new feature space. To illustrate the process, it also shows the first instance in the dataset transformed to this new space.
+
+```
+*** mRMR features ***
+Feature Score
+73      0,8466
+40      0,4479
+83      0,1962
+63      0,3151
+67      0,2435
+6       0,2881
+80      0,2492
+39      0,2128
+22      0,1550
+82      0,1391
+5       0,1153
+4       0,1042
+76      0,0878
+3       0,0999
+17      0,0858
+15      0,0791
+14      0,0744
+16      0,0704
+18      0,0675
+19      0,0619
+20      0,0553
+51      0,0527
+52      0,0458
+36      0,0437
+75      0,0432
+
+(0.0,(25,[0,4,9,13,18,19,20,21,22,24],[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]))
+```
+
+It can be also attached to a spark instance with the following command:
 
 `$ spark-shell --master local[*] --jars fast-mRMR/spark/target/spark-fast-mrmr-0.1.jar`
 
@@ -57,38 +91,3 @@ object FStest {
   }
 }
 ```
-
-This outputs a rank of features separated by commas and transform the instances in _a2a.libsvm_ to the new feature space. To illustrate the process, it also shows the first instance in the dataset transformed to this new space.
-
-```
-*** mRMR features ***
-Feature Score
-73      0,8466
-40      0,4479
-83      0,1962
-63      0,3151
-67      0,2435
-6       0,2881
-80      0,2492
-39      0,2128
-22      0,1550
-82      0,1391
-5       0,1153
-4       0,1042
-76      0,0878
-3       0,0999
-17      0,0858
-15      0,0791
-14      0,0744
-16      0,0704
-18      0,0675
-19      0,0619
-20      0,0553
-51      0,0527
-52      0,0458
-36      0,0437
-75      0,0432
-
-(0.0,(25,[0,4,9,13,18,19,20,21,22,24],[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]))
-```
-
