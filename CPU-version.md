@@ -2,9 +2,15 @@
 
 Here, we put all the information about the sequential version for CPU written in C++.
 
+## Prerequisites:
+
+Boost library for C++ must be installed and linked in the Makefile. In most Linux systems, it is enough with typing:
+
+`apt-get/yum install boost-devel`
+
 ## Compilation
 
-In order to compile the sequential version, we include a Makefile file in _cpu/src_ folder that generates a binary file called _fast-mrmr_.
+In order to compile the sequential version, we include a Makefile example in _cpu/src_ folder that generates a binary file called _fast-mrmr_.
 
 `cd fast-mRMR/cpu/src && make && chmod +x fast-mrmr`
 
