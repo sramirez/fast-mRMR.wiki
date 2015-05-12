@@ -8,7 +8,11 @@ This is an improved greedy implementation of the classical feature selection met
 
 - **Data access pattern**: The access pattern of mRMR to the dataset is by feature, in contrast to many other ML (machine learning) algorithms, in which access pattern is row-wise. Although being a low-level technical nuance, this aspect can significantly degrade mRMR performance since random access has a much greater cost than block-wise access. This is specially important in the case of GPU, since data has to be transferred from CPU memory to GPU global memory. Here, we reorganize the way in which data is stored in memory, changing it to a columnar format.
 
-Here, we include implementations for this new proposal in several platforms. Firstly, we provide a sequential implementation in C++ for CPU processing. We also provide a GPU implementation using CUDA in order to obtain a speedup over the previous version by taking advantage of GPU thread-parallelism. And finally, a Apache Spark's implementation of the algorithm is included for large-scale problems, which need to be processed in a distributed fashion in order to obtain efficient solutions.
+Here, we include implementations for this new proposal in several platforms. 
+
+1 **Sequential version**: we provide a sequential implementation in C++ for CPU processing to be executed in a single machine that includes all previous optimizations.
+2 **CUDA implementation**: we also provide a GPU implementation using CUDA in order to speedup the previous version by taking advantage of GPU thread-parallelism. 
+3 ** Apache Spark's version**: a Apache Spark's implementation of the algorithm is also included for large-scale problems, which require a distributed processing in order to obtain efficient solutions.
 
 ## References
 
