@@ -22,11 +22,11 @@ Here, we include implementations for this new proposal in several platforms.
 
 ## Project structure:
 
-* cpu: C++ code for CPU.
-* gpu: CUDA code for GPU implementation.
-* spark: Scala code for distributed algorithm for Apache Spark platform.
-* utils: this folder contains a data reader that transforms data in CSV format to the format required by fast-mRMR algorithm (in binary and columnar format). It also includes a data generator method in case we want to generate synthetic data specifying the structure of this data.
-* examples: a folder with examples for all versions implemented.   
+* _cpu_: C++ code for CPU.
+* _gpu_: CUDA code for GPU implementation.
+* _spark_: Scala code for distributed processing in Apache Spark platform.
+* _utils_: this contains a data reader program that transforms data in CSV format to the format required by fast-mRMR algorithm (in binary and columnar-wise format). It also includes a data generator method in case we want to generate synthetic data specifying the structure of this data.
+* _examples_: a folder with examples for all versions implemented.   
 
 ## References
 
