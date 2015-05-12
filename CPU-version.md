@@ -1,6 +1,6 @@
 # CPU version
 
-Here, we put all the information about the sequential version for CPU written in C++.
+Here, we show all information about the sequential version for CPU written in C++.
 
 ## Prerequisites:
 
@@ -16,11 +16,11 @@ In order to compile the sequential version, we include a Makefile example in _cp
 
 ## Example
 
-To execute the feature selection method, we have to execute the following command:
+To execute the feature selection method, we have to type the following command:
 
 `cd fast-mRMR/cpu/src && ./fast-mrmr -f ../data.mrmr -n 50`
 
-The options available in the algorithm are the followings:
+It only reads data in mRMR-format. Data in CSV format can be transformed to this specific format using [Data Reader](https://github.com/sramirez/fast-mRMR/wiki/Data-Reader). The options available in the algorithm are:
 
 ```
 -f <inputfile> MRMR file generated using mrmrReader (default: ../data.mrmr).
