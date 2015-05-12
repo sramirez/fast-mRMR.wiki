@@ -16,7 +16,7 @@ To execute the feature selection method, we have to execute the following comman
 
 The options available in the algorithm are the followings:
 
-`-f <inputfile> MRMR file generated using mrmrReader (default: data.mrmr).`
+`-f <inputfile> MRMR file generated using mrmrReader (default: ../data.mrmr).`
 
 `-c <classindex> Indicates the class index in the dataset (default: 0).`
 
