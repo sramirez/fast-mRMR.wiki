@@ -22,17 +22,17 @@ To execute the feature selection method, we have to execute the following comman
 
 The options available in the algorithm are the followings:
 
-`-f <inputfile> MRMR file generated using mrmrReader (default: ../data.mrmr).`
-
-`-c <classindex> Indicates the class index in the dataset (default: 0).`
-
-`-a <nfeatures> Indicates the number of features to select (default: 10).`
-
-`-h Prints this message`
+```
+-f <inputfile> MRMR file generated using mrmrReader (default: ../data.mrmr).
+-c <classindex> Indicates the class index in the dataset (default: 0).
+-a <nfeatures> Indicates the number of features to select (default: 10).
+-h Prints this message
+```
 
 This outputs a rank of features separated by commas:
 
-`./fast-mrmr`
-
-`765,1582,1672,513,1671,1325,1381,1972,1423,1412`
+```
+./fast-mrmr
+765,1582,1672,513,1671,1325,1381,1972,1423,1412
+```
 
