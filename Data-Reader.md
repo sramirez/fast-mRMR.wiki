@@ -1,6 +1,6 @@
 # Data Reader
 
-fast-mRMR uses a specific format (binary and columnar) to speed up the subsequent process. It is because of that, we created a Data Reader program that transforms data in CSV format to mRMR-format. It reads a CSV file (with header) and transforms it in a binary file called "data.mrmr".
+fast-mRMR uses a specific format (binary and columnar) to speed up the subsequent process. It is because of that, we created a Data Reader program that transforms data in CSV format to mRMR-format. It reads a CSV file (with header) and transforms it in a binary file called "data.mrmr". It is only needed by CPU and GPU versions. Spark's version can read whatever Spark allows.
 
 ## Compilation
 
