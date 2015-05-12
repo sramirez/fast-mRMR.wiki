@@ -10,9 +10,9 @@ This is an improved greedy implementation of the classical feature selection met
 
 Here, we include implementations for this new proposal in several platforms. 
 
-1 **Sequential version**: we provide a sequential implementation in C++ for CPU processing to be executed in a single machine that includes all previous optimizations.
-2 **CUDA implementation**: we also provide a GPU implementation using CUDA in order to speedup the previous version by taking advantage of GPU thread-parallelism. 
-3 ** Apache Spark's version**: a Apache Spark's implementation of the algorithm is also included for large-scale problems, which require a distributed processing in order to obtain efficient solutions.
+1. **Sequential version**: we provide a sequential implementation in C++ for CPU processing to be executed in a single machine that includes all previous optimizations.
+2. **CUDA implementation**: we also provide a GPU implementation using CUDA in order to speedup the previous version by taking advantage of GPU thread-parallelism. 
+3. **Apache Spark**: a Apache Spark's implementation of the algorithm is also included for large-scale problems, which require a distributed processing in order to obtain efficient solutions.
 
 ## References
 
