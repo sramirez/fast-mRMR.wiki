@@ -14,6 +14,14 @@ Here, we include implementations for this new proposal in several platforms.
 2. **CUDA implementation**: we also provide a GPU implementation using CUDA in order to speedup the previous version by taking advantage of GPU thread-parallelism. 
 3. **Apache Spark**: a Apache Spark's implementation of the algorithm is also included for large-scale problems, which require a distributed processing in order to obtain efficient solutions.
 
+## Project structure:
+
+* cpu: C++ code for CPU.
+* gpu: CUDA code for GPU implementation.
+* spark: Scala code for distributed algorithm for Apache Spark platform.
+* utils: this folder contains a data reader that transforms data in CSV format to the format required by fast-mRMR algorithm (in binary and columnar format). It also includes a data generator method in case we want to generate synthetic data specifying the structure of this data.
+* examples: a folder with examples for all versions implemented.   
+
 ## References
 
 [1] _"Feature selection based on mutual information: criteria of max-dependency, max-relevance, and min-redundancy,"_ Hanchuan Peng, Fuhui Long, and Chris Ding IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol. 27, No. 8, pp.1226-1238, 2005.
