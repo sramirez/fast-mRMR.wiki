@@ -1,14 +1,15 @@
 # Spark version
 
-Here, we put all the information about the distributed mRMR version for Apache Spark.
+Here, we shows all the information about the distributed mRMR version for Apache Spark.
 
 ## Prerequisites
 
-Spark and Maven must be installed.
+* Spark 1.3.x must be installed (it also runs on 1.2 version, tuning the correspondent parameter in the pom.xml file).
+* Maven must be installed if we want to compile the package. Anyway, the JAR file is provided.
 
 ## Compilation
 
-In order to compile the program, we include a POM file that compiles the code and creates a JAR file that can be executed or attached to a spark-shell/spark-submit instance.
+For compilation purpose, we include a POM file that compiles the code and creates a JAR file that can be executed or attached in a spark-shell/spark-submit instance.
 
 `cd fast-mRMR/spark && mvn package`
 
@@ -16,11 +17,11 @@ This generates a building jar in: fast-mRMR/spark/target/spark-fast-mrmr-0.1.jar
 
 ## Example
 
-To execute the feature selection method, we have to execute the following command:
+To execute the selector method, we have to type the following command:
 
 `$ spark-submit --master local[*] --driver-memory 4g --class examples.FStest ~/git/fast-mRMR/spark/target/spark-fast-mrmr-0.1.jar`
 
-his outputs a rank of features separated by commas and transform the instances in _a2a.libsvm_ to the new feature space. To illustrate the process, it also shows the first instance in the dataset transformed to this new space.
+It outputs a ranking of features separated by rows (in a descending order), and transform the instances in _a2a.libsvm_ file to the new feature-space. To illustrate the process, it also shows the first instance in the dataset projected into this new space.
 
 ```
 *** mRMR features ***
@@ -54,18 +55,18 @@ Feature Score
 (0.0,(25,[0,4,9,13,18,19,20,21,22,24],[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]))
 ```
 
-It can be also attached to a spark instance with the following command:
+The JAR app can be also attached to a Spark's instance with the following command:
 
-`$ spark-shell --master local[*] --jars fast-mRMR/spark/target/spark-fast-mrmr-0.1.jar`
+`$ spark-shell --master local[*] **--jars** fast-mRMR/spark/target/spark-fast-mrmr-0.1.jar`
 
-Now, it can be used by importing the main class: MrmrSelector
+Now, it can be used by importing the main class: **MrmrSelector**:
 
 ```
 scala> import org.apache.spark.mllib.feature.MrmrSelector
 import org.apache.spark.mllib.feature.MrmrSelector
 ```
 
-A complete example can be found in examples.FStest, which is listed as follows:
+A complete example can be found in examples.FStest, which is listed below:
 
 ```
 package examples
