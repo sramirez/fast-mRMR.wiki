@@ -16,20 +16,20 @@ In order to compile the sequential version, we include a Makefile example in _cp
 
 ## Example
 
-To execute the feature selection method, we have to type the following command:
+To execute the feature selection method, we must type the following:
 
 `cd fast-mRMR/cpu/src && ./fast-mrmr -f ../data.mrmr -n 50`
 
-It only reads data in mRMR-format. Data in CSV format can be transformed to this specific format using [Data Reader](https://github.com/sramirez/fast-mRMR/wiki/Data-Reader). The options available in the algorithm are:
+The selector is designed to only read data in mRMR-format. Data in CSV format can be transformed to this specific format using [Data Reader](https://github.com/sramirez/fast-mRMR/wiki/Data-Reader). The options available in the algorithm are:
 
 ```
 -f <inputfile> MRMR file generated using mrmrReader (default: ../data.mrmr).
 -c <classindex> Indicates the class index in the dataset (default: 0).
 -a <nfeatures> Indicates the number of features to select (default: 10).
--h Prints this message
+-h Prints this message.
 ```
 
-This outputs a rank of features separated by commas:
+fast-mRMR's output consists of a ranking of features separated by commas (in descending order):
 
 ```
 ./fast-mrmr
