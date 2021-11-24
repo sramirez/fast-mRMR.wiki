@@ -18,7 +18,7 @@ In order to compile the sequential version, we include a Makefile example in _cp
 
 To execute the feature selection method, we must type the following:
 
-`cd fast-mRMR/cpu/src && ./fast-mrmr -f ../data.mrmr -n 50`
+`cd fast-mRMR/cpu/src && ./fast-mrmr -f ../data.mrmr -a 50`
 
 The selector is designed to only read data in mRMR-format. Data in CSV format can be transformed to this specific format using [Data Reader](https://github.com/sramirez/fast-mRMR/wiki/Data-Reader). The options available in the algorithm are:
 
